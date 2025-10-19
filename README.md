@@ -50,4 +50,6 @@ pH_Final.ino: The main Arduino sketch that contains all the logic for initializi
 
 ph_model.h: A C++ header file containing the converted TensorFlow Lite model data as a large byte array.
 
-converter.py: The Python script used to convert the original .h5 Keras model into the ph_model.h C++ file.      
+converter.py: The Python script used to convert the original .h5 Keras model into the ph_model.h C++ file.
+
+pH.h5: The original, pre-trained Keras model file that serves as the source for the conversion process.
